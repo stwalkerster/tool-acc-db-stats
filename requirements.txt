@@ -1,0 +1,2 @@
+toolforge==6.1.0
+pymysql>=1.0.3
